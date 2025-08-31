@@ -1,0 +1,12 @@
+
+{
+  "name": "sun-graphics",
+  "version": "1.0.0",
+  "factorio_version": "2.0",
+  "title": "New Star Graphics",
+  "author": "Bunshaman",
+  "contact": "bunshaman on discord",
+  "dependencies": ["base >= 2.0.7",
+    "space-age"],
+  "description": "Simply changes the graphics of the Star in the starmap view."
+}
